@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashSnap // Premium Interactive Engine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Space+Grotesk:wght@500;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <section id="screen-landing" class="screen active">
+      <header class="navbar">
+    <div class="brand-header">
+        <span class="logo-icon">📸</span>
+        <span class="logo-text">FLASHSNAP</span>
+    </div>
+
+    <nav class="nav-links">
+        <a href="#screen-landing">Home</a>
+        <a href="#features">Features</a>
+        <a href="#">Pricing</a>
+        <a href="contact.html" class="nav-route">Contact Us</a>
+    </nav>
+      </header>
+
+      <div class="hero-section">
+
+    <div class="hero-content">
+        <h1>
+            Capture the <span class="text-gradient">Vibe</span>
+            Instantly.
+        </h1>
+
+        <p>
+            A next-gen digital photobooth engine. Pick your aesthetic matrix,
+            switch dynamic canvas frames, and instantly render high-res memory strips.
+        </p>
+
+        <button id="btn-start-journey" class="btn-primary">
+            Launch Booth →
+        </button>
+    </div>
+
+    <div class="hero-card">
+
+        <div class="badge">
+            ⚡ CREATOR STUDIO LIVE
+        </div>
+
+        <img src="preview.png" alt="photobooth preview">
+
+        <div class="hero-card-content">
+            <h2>Ready to share your story?</h2>
+
+            <p>
+                Don't let beautiful moments slide away. Click launch,
+                select your dynamic layout template, strike your best
+                poses, and download high-quality composite strips
+                instantly.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+<section class="social-section">
+
+    <h4>FOLLOW US // CONNECT</h4>
+
+    <div class="social-grid">
+
+        <div class="social-card">📘 FlashSnap on Facebook</div>
+
+        <div class="social-card">📷 FlashSnap on Instagram</div>
+
+        <div class="social-card">🎵 FlashSnap on TikTok</div>
+
+        <div class="social-card">✖ FlashSnap on X Platform</div>
+
+        <div class="social-card">👻 FlashSnap on Snapchat</div>
+
+    </div>
+
+</section>
+
+      <div class="ticker-wrap">
+        <div class="ticker">
+          <div class="ticker-item">🔥 12,408 Strips Rendered Today</div>
+          <div class="ticker-item">⚡ Current Meta: Velvet Maroon + Horizontal Grid</div>
+          <div class="ticker-item">✨ 4-Cut Vertical Film Strips Trending #1</div>
+          <div class="ticker-item">🎨 Airmail 1954 Vintage Stamp Filter Loaded</div>
+          <div class="ticker-item">📸 Camera Calibration Status: High-Fidelity Ready</div>
+        </div>
+      </div>
+
+     <section id="features" class="features-grid">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="f-icon">🎨</div>
+          <h3>Dynamic Aesthetics</h3>
+          <p>Switch between Classic B&W, Document Passport, Airmail Stamp, and Deep Maroon templates on the fly.</p>
+        </div>
+        <div class="feature-card">
+          <div class="f-icon">🎞️</div>
+          <h3>Custom Frames</h3>
+          <p>Choose 4, 5, or 6 portrait film cuts or horizontal wide cards optimized for digital downloads.</p>
+        </div>
+        <div class="feature-card">
+          <div class="f-icon">✨</div>
+          <h3>Canvas Rendering</h3>
+          <p>Stitches individual webcam captures directly into a singular, high-fidelity composite strip.</p>
+        </div>
+      </div>
+     </section>
+      
+    </section>
+
+    <section id="screen-booth" class="screen hidden">
+      <button id="btn-back-home" class="btn-secondary">← Back Home</button>
+
+      <div class="booth-layout">
+        
+        <div class="control-panel">
+          <h2>Booth Settings</h2>
+          
+          <div class="config-group">
+            <label class="section-label" for="theme-select">1. Select Aesthetic Theme</label>
+            <select id="theme-select" class="booth-dropdown">
+              <option value="bw">Classic B&W (Kodak Style)</option>
+              <option value="passport">Official Passport ID</option>
+              <option value="mail">Airmail 1954 Vintage Stamp</option>
+              <option value="maroon">Velvet Maroon Studio</option>
+            </select>
+          </div>
+
+          <div class="config-group">
+            <label class="section-label" for="frame-style-select">2. Select Layout Style</label>
+            <select id="frame-style-select" class="booth-dropdown">
+              <option value="vertical">Vertical Classic Strip</option>
+              <option value="horizontal">Horizontal Postcard Grid</option>
+            </select>
+          </div>
+
+          <div class="config-group">
+            <label class="section-label" for="frame-count-select">3. Picture Capacity Limit</label>
+            <select id="frame-count-select" class="booth-dropdown">
+              <option value="4">4 Frames (Classic Quartet)</option>
+              <option value="5">5 Frames (Extended Pentaptych)</option>
+              <option value="6">6 Frames (Cinematic Hexaptych)</option>
+            </select>
+          </div>
+
+          <div class="config-group slider-panel-wrapper">
+            <label class="section-label">4. Fine-Tune Adjustments</label>
+            
+            <div class="slider-element-row">
+              <div class="slider-label-row">
+                <span>Hue Rotation</span>
+                <span id="hue-val">0°</span>
+              </div>
+              <input type="range" id="slider-hue" min="0" max="360" value="0" class="booth-slider">
+            </div>
+
+            <div class="toggle-element-row">
+              <label class="toggle-switch-container">
+                <input type="checkbox" id="toggle-bw-filter">
+                <span class="toggle-slider-switch"></span>
+              </label>
+              <span class="toggle-field-label">Force Hard B&W Monofilter</span>
+            </div>
+          </div>
+
+          <div class="hud-tracker">
+            <span class="hud-title">Capture Sequence</span>
+            <div class="hud-bar"><div id="hud-progress-fill" style="width: 0%;"></div></div>
+            <span id="hud-text" class="hud-status">0 / 4 Slots Occupied</span>
+          </div>
+
+          <div class="action-zone">
+            <button id="snap-btn" class="btn-capture">⚡ Take Photo (3s Timer)</button>
+          </div>
+        </div>
+
+        <div class="viewfinder-panel">
+          <div class="camera-box">
+            <video id="webcam" autoplay playsinline></video>
+            <div id="countdown" class="countdown-overlay hidden">3</div>
+            <div id="flash-overlay" class="flash-hide"></div>
+          </div>
+
+          <div class="output-box">
+            <h3>Live Render Strip</h3>
+            <div id="gallery-wrapper" class="gallery-white-card-container">
+              <div id="gallery" class="strip-preview bw-theme layout-vertical">
+                </div>
+            </div>
+            
+            <div class="export-actions-row">
+              <button id="download-btn" class="btn-primary btn-save hidden">Download Stitched Canvas Strip ↓</button>
+              <button id="share-btn" class="btn-share-portal hidden">📤 Share to Social Media</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+  <canvas id="canvas" style="display:none;"></canvas>
+  <script src="app.js"></script>
+
+  <footer class="footer">
+
+    <h3>FlashSnap</h3>
+
+    <p>
+        Premium Interactive Photobooth Engine
+    </p>
+
+</footer>
+</body>
+
+
+</html>
